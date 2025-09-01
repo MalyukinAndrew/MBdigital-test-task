@@ -5,7 +5,7 @@ import { yupResolver } from '@hookform/resolvers/yup';
 import axios from 'axios';
 import type { AxiosError } from 'axios';
 import { registerSchema } from '../validationSchemas';
-import type { RegisterFormData } from '../types/index';
+import type { RegisterFormData } from '../types';
 import { useNavigate } from 'react-router-dom';
 
 export const RegisterForm: React.FC = () => {

@@ -1,5 +1,5 @@
 import axios from 'axios';
-import type { Course } from '../types/index';
+import type { Course } from '../types';
 
 export async function getCourses(): Promise<Course[]> {
   const response = await axios.get<Course[]>('/api/courses');
