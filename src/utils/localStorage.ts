@@ -1,4 +1,4 @@
-import type { User } from '../types/index';
+import type { User } from '../types';
 
 const USER_STORAGE_KEY = 'authenticated_user';
 

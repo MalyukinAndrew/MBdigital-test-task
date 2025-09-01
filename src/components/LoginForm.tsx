@@ -5,7 +5,7 @@ import { yupResolver } from '@hookform/resolvers/yup';
 import axios from 'axios';
 import type { AxiosError } from 'axios';
 import { loginSchema } from '../validationSchemas';
-import type { LoginFormData, User } from '../types/index';
+import type { LoginFormData, User } from '../types';
 import { useAuth } from '../hooks/useAuth';
 import { useNavigate } from 'react-router-dom';
 

@@ -1,10 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
-import type { User } from '../types/index';
-import {
-  saveUserToStorage,
-  getUserFromStorage,
-  removeUserFromStorage,
-} from '../utils/localStorage';
+import type { User } from '../types';
+import { saveUserToStorage, getUserFromStorage, removeUserFromStorage } from '../utils';
 import { useNavigate } from 'react-router-dom';
 
 interface UseAuthReturn {
